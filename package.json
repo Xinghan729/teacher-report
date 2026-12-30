@@ -1,0 +1,19 @@
+{
+  "name": "teacher-report-standalone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "日语教师每日工作汇报（独立云端版）：无需电脑与 Agent，定时自动生成夜樱笺汇报图并推送到微信。",
+  "type": "module",
+  "main": "./src/server.js",
+  "scripts": {
+    "start": "node ./src/server.js",
+    "migrate": "node ./scripts/migrate-from-dsh.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
